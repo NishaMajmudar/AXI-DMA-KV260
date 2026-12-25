@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Fri Dec 25 10:50:35 2026
+# Process ID         : 30016
+# Current directory  : C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/impl_1
+# Command line       : vivado.exe -log DMA_bd_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source DMA_bd_wrapper.tcl -notrace
+# Log file           : C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/impl_1/DMA_bd_wrapper.vdi
+# Journal file       : C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/impl_1\vivado.jou
+# Running On         : LAPTOP-36I0A3JR
+# Platform           : Windows 11
+# Operating System   : 22631
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16831 MB
+# Swap memory        : 22595 MB
+# Total Virtual      : 39426 MB
+# Available Virtual  : 7929 MB
+#-----------------------------------------------------------
+source DMA_bd_wrapper.tcl -notrace

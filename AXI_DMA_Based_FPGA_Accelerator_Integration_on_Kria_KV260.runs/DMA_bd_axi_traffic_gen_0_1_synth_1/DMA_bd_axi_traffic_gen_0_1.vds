@@ -1,0 +1,496 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Fri Dec 25 10:35:27 2026
+# Process ID         : 32144
+# Current directory  : C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260.runs/DMA_bd_axi_traffic_gen_0_1_synth_1
+# Command line       : vivado.exe -log DMA_bd_axi_traffic_gen_0_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source DMA_bd_axi_traffic_gen_0_1.tcl
+# Log file           : C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260.runs/DMA_bd_axi_traffic_gen_0_1_synth_1/DMA_bd_axi_traffic_gen_0_1.vds
+# Journal file       : C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260.runs/DMA_bd_axi_traffic_gen_0_1_synth_1\vivado.jou
+# Running On         : LAPTOP-36I0A3JR
+# Platform           : Windows 11
+# Operating System   : 22631
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16831 MB
+# Swap memory        : 21255 MB
+# Total Virtual      : 38087 MB
+# Available Virtual  : 6214 MB
+#-----------------------------------------------------------
+source DMA_bd_axi_traffic_gen_0_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:38 . Memory (MB): peak = 605.254 ; gain = 305.844
+Command: synth_design -top DMA_bd_axi_traffic_gen_0_1 -part xck26-sfvc784-2LV-c -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xck26'
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:22 . Memory (MB): peak = 1763.680 ; gain = 1099.750 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 30672
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:16 . Memory (MB): peak = 2024.422 ; gain = 260.742
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-10929] literal value 'hff truncated to fit in 7 bits [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:1485]
+WARNING: [Synth 8-11065] parameter 'bmg_xpm_sel' becomes localparam in 'axi_traffic_gen_v3_0_24_systeminit_dmg' with formal parameter declaration list [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:13806]
+INFO: [Synth 8-6157] synthesizing module 'DMA_bd_axi_traffic_gen_0_1' [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/synth/DMA_bd_axi_traffic_gen_0_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_traffic_gen_v3_0_24_top' [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15271]
+INFO: [Synth 8-6157] synthesizing module 'axi_traffic_gen_v3_0_24_streaming_top' [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-6157] synthesizing module 'axi_traffic_gen_v3_0_24_randgen' [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:765]
+INFO: [Synth 8-6155] done synthesizing module 'axi_traffic_gen_v3_0_24_randgen' (0#1) [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:765]
+INFO: [Synth 8-6155] done synthesizing module 'axi_traffic_gen_v3_0_24_streaming_top' (0#1) [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-6157] synthesizing module 'axi_traffic_gen_v3_0_24_asynch_rst_ff' [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'axi_traffic_gen_v3_0_24_asynch_rst_ff' (0#1) [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_single' [C:/kria_project/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_single' (0#1) [C:/kria_project/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6155] done synthesizing module 'axi_traffic_gen_v3_0_24_top' (0#1) [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15271]
+INFO: [Synth 8-6155] done synthesizing module 'DMA_bd_axi_traffic_gen_0_1' (0#1) [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/synth/DMA_bd_axi_traffic_gen_0_1.v:53]
+INFO: [Synth 8-6014] Unused sequential element awvalid_s_ff_reg was removed.  [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12742]
+INFO: [Synth 8-6014] Unused sequential element wvalid_s_ff_reg was removed.  [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12744]
+INFO: [Synth 8-6014] Unused sequential element wstrb_ff_reg was removed.  [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12738]
+INFO: [Synth 8-6014] Unused sequential element araddrbus_ff_reg was removed.  [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12757]
+INFO: [Synth 8-6014] Unused sequential element arvalid_s_ff_reg was removed.  [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12759]
+INFO: [Synth 8-6014] Unused sequential element AXIS1_SPARSE_STROBE.sparse_keep_strb_int_reg was removed.  [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:13561]
+INFO: [Synth 8-6014] Unused sequential element axis1_gen_in_nxt_data_d1_reg was removed.  [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:13693]
+INFO: [Synth 8-3848] Net m_axi_awid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15407]
+INFO: [Synth 8-3848] Net m_axi_awaddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15408]
+INFO: [Synth 8-3848] Net m_axi_awlen in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15409]
+INFO: [Synth 8-3848] Net m_axi_awsize in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15410]
+INFO: [Synth 8-3848] Net m_axi_awburst in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15411]
+INFO: [Synth 8-3848] Net m_axi_awlock in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15412]
+INFO: [Synth 8-3848] Net m_axi_awcache in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15413]
+INFO: [Synth 8-3848] Net m_axi_awprot in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15414]
+INFO: [Synth 8-3848] Net m_axi_awqos in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15415]
+INFO: [Synth 8-3848] Net m_axi_awuser in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15416]
+INFO: [Synth 8-3848] Net m_axi_awvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15417]
+INFO: [Synth 8-3848] Net m_axi_wlast in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15419]
+INFO: [Synth 8-3848] Net m_axi_wdata in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15420]
+INFO: [Synth 8-3848] Net m_axi_wstrb in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15421]
+INFO: [Synth 8-3848] Net m_axi_wvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15422]
+INFO: [Synth 8-3848] Net m_axi_bready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15427]
+INFO: [Synth 8-3848] Net m_axi_arid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15429]
+INFO: [Synth 8-3848] Net m_axi_araddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15430]
+INFO: [Synth 8-3848] Net m_axi_arlen in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15431]
+INFO: [Synth 8-3848] Net m_axi_arsize in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15432]
+INFO: [Synth 8-3848] Net m_axi_arburst in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15433]
+INFO: [Synth 8-3848] Net m_axi_arlock in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15434]
+INFO: [Synth 8-3848] Net m_axi_arcache in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15435]
+INFO: [Synth 8-3848] Net m_axi_arprot in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15436]
+INFO: [Synth 8-3848] Net m_axi_arqos in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15437]
+INFO: [Synth 8-3848] Net m_axi_aruser in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15438]
+INFO: [Synth 8-3848] Net m_axi_arvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15439]
+INFO: [Synth 8-3848] Net m_axi_rready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15446]
+INFO: [Synth 8-3848] Net irq_out in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15490]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_awaddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15494]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_awprot in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15495]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_awvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15496]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_wdata in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15498]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_wstrb in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15499]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_wvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15500]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_bready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15504]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_araddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15505]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_arvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15506]
+INFO: [Synth 8-3848] Net m_axi_lite_ch1_rready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15511]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_awaddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15512]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_awprot in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15513]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_awvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15514]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_wdata in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15516]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_wstrb in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15517]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_wvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15518]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_bready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15522]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_araddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15523]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_arvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15524]
+INFO: [Synth 8-3848] Net m_axi_lite_ch2_rready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15529]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_awaddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15530]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_awprot in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15531]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_awvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15532]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_wdata in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15534]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_wstrb in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15535]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_wvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15536]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_bready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15540]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_araddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15541]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_arvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15542]
+INFO: [Synth 8-3848] Net m_axi_lite_ch3_rready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15547]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_awaddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15548]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_awprot in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15549]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_awvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15550]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_wdata in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15552]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_wstrb in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15553]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_wvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15554]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_bready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15558]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_araddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15559]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_arvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15560]
+INFO: [Synth 8-3848] Net m_axi_lite_ch4_rready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15565]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_awaddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15566]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_awprot in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15567]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_awvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15568]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_wdata in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15570]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_wstrb in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15571]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_wvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15572]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_bready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15576]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_araddr in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15577]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_arvalid in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15578]
+INFO: [Synth 8-3848] Net m_axi_lite_ch5_rready in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15583]
+INFO: [Synth 8-3848] Net done in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15584]
+INFO: [Synth 8-3848] Net status in module/entity axi_traffic_gen_v3_0_24_top does not have driver. [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:15585]
+WARNING: [Synth 8-7129] Port src_clk in module xpm_cdc_single is either unconnected or has no load [C:/kria_project/2026.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-7129] Port wlast_s in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port wstrb_s[3] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port wstrb_s[2] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port wstrb_s[1] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port wstrb_s[0] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[31] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[30] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[29] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[28] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[27] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[26] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[25] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[24] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[23] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[22] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[21] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[20] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[19] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[18] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[17] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[16] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[15] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[14] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[13] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[12] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[11] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[10] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[9] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[8] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[7] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[1] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port araddr_s[0] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tvalid in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tlast in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[31] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[30] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[29] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[28] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[27] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[26] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[25] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[24] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[23] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[22] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[21] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[20] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[19] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[18] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[17] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[16] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[15] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[14] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[13] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[12] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[11] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[10] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[9] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[8] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[7] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[6] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[5] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[4] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[3] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[2] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[1] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdata[0] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tstrb[3] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tstrb[2] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tstrb[1] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tstrb[0] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tkeep[3] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tkeep[2] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tkeep[1] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tkeep[0] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tuser[7] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tuser[6] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tuser[5] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tuser[4] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tuser[3] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tuser[2] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tuser[1] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tuser[0] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tid[7] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tid[6] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tid[5] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tid[4] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tid[3] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tid[2] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tid[1] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tid[0] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdest[7] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdest[6] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdest[5] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdest[4] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdest[3] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdest[2] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdest[1] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis1_in_tdest[0] in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Synth 8-7129] Port axis2_in_tvalid in module axi_traffic_gen_v3_0_24_streaming_top is either unconnected or has no load [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ipshared/6841/hdl/axi_traffic_gen_v3_0_rfs.v:12580]
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:21 . Memory (MB): peak = 2161.559 ; gain = 397.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:21 . Memory (MB): peak = 2161.559 ; gain = 397.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:21 . Memory (MB): peak = 2161.559 ; gain = 397.879
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-5289] Open Elaborated Results complete. Time (s): cpu = 00:00:11 ; elapsed = 00:00:21 . Memory (MB): peak = 2161.559 ; gain = 397.879 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:11 ; elapsed = 00:00:21 . Memory (MB): peak = 2161.559 ; gain = 397.879 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 2161.559 ; gain = 0.000
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.062 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:14 ; elapsed = 00:00:44 . Memory (MB): peak = 2161.559 ; gain = 1497.629 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.137 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2161.559 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/DMA_bd_axi_traffic_gen_0_1_ooc.xdc] for cell 'inst'
+create_clock: Time (s): cpu = 00:00:09 ; elapsed = 00:00:17 . Memory (MB): peak = 2243.402 ; gain = 20.789
+Finished Parsing XDC File [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/DMA_bd_axi_traffic_gen_0_1_ooc.xdc] for cell 'inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/DMA_bd_axi_traffic_gen_0_1_ooc.xdc complete. Time (s): cpu = 00:00:09 ; elapsed = 00:00:17 . Memory (MB): peak = 2243.402 ; gain = 20.789 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/DMA_bd_axi_traffic_gen_0_1.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/DMA_bd_axi_traffic_gen_0_1.xdc] for cell 'inst'
+INFO: [Netlist 29-5289] Parse XDC File c:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/DMA_bd_axi_traffic_gen_0_1.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:09 ; elapsed = 00:00:17 . Memory (MB): peak = 2243.402 ; gain = 20.789 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Parsing XDC File [C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260.runs/DMA_bd_axi_traffic_gen_0_1_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260.runs/DMA_bd_axi_traffic_gen_0_1_synth_1/dont_touch.xdc]
+INFO: [Netlist 29-5289] Parse XDC File C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260.runs/DMA_bd_axi_traffic_gen_0_1_synth_1/dont_touch.xdc complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/kria_project/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.050 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Parse XDC File C:/kria_project/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/kria_project/2026.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/DMA_bd_axi_traffic_gen_0_1_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/DMA_bd_axi_traffic_gen_0_1_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-1714] 2 XPM XDC files have been applied to the design.
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Completed Processing XDC Constraints
+
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:10 ; elapsed = 00:00:18 . Memory (MB): peak = 2243.402 ; gain = 81.844 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.040 . Memory (MB): peak = 2243.402 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2243.402 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Netlist 29-5289] Evaluating Saved Patterns Data complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2244.902 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.151 . Memory (MB): peak = 2244.902 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:34 ; elapsed = 00:01:04 . Memory (MB): peak = 2244.902 ; gain = 481.223
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:34 ; elapsed = 00:01:04 . Memory (MB): peak = 2244.902 ; gain = 481.223
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:34 ; elapsed = 00:01:04 . Memory (MB): peak = 2244.902 ; gain = 481.223
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:34 ; elapsed = 00:01:04 . Memory (MB): peak = 2244.902 ; gain = 481.223
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:01:11 . Memory (MB): peak = 2244.902 ; gain = 481.223
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:01 ; elapsed = 00:01:57 . Memory (MB): peak = 2913.906 ; gain = 1150.227
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:04 ; elapsed = 00:02:04 . Memory (MB): peak = 2975.371 ; gain = 1211.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:05 ; elapsed = 00:02:05 . Memory (MB): peak = 2977.848 ; gain = 1214.168
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:06 ; elapsed = 00:02:31 . Memory (MB): peak = 3222.555 ; gain = 1458.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:06 ; elapsed = 00:02:31 . Memory (MB): peak = 3222.555 ; gain = 1458.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:06 ; elapsed = 00:02:31 . Memory (MB): peak = 3222.555 ; gain = 1458.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:06 ; elapsed = 00:02:31 . Memory (MB): peak = 3222.555 ; gain = 1458.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:06 ; elapsed = 00:02:31 . Memory (MB): peak = 3222.555 ; gain = 1458.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:06 ; elapsed = 00:02:31 . Memory (MB): peak = 3222.555 ; gain = 1458.875
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY8 |    11|
+|2     |LUT1   |    18|
+|3     |LUT2   |    37|
+|4     |LUT3   |    23|
+|5     |LUT4   |   112|
+|6     |LUT5   |    77|
+|7     |LUT6   |   150|
+|8     |FDPE   |     4|
+|9     |FDRE   |   527|
+|10    |FDSE   |    17|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:06 ; elapsed = 00:02:31 . Memory (MB): peak = 3222.555 ; gain = 1458.875
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:43 ; elapsed = 00:02:12 . Memory (MB): peak = 3222.555 ; gain = 1375.531
+Synthesis Optimization Complete : Time (s): cpu = 00:01:06 ; elapsed = 00:02:34 . Memory (MB): peak = 3222.555 ; gain = 1458.875
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.065 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.399 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.401 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 3222.555 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 11 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.285 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.335 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.834 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.630 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.130 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.074 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.073 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.980 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 3222.555 ; gain = 0.000 . Actual Allocated Memory (MB) = 0.00 ; Actual Memory Gain (MB) = 0.00 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3222.555 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: de4cbf03
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+276 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:09 ; elapsed = 00:03:04 . Memory (MB): peak = 3222.555 ; gain = 2558.625
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 3222.555 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260.runs/DMA_bd_axi_traffic_gen_0_1_synth_1/DMA_bd_axi_traffic_gen_0_1.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP DMA_bd_axi_traffic_gen_0_1, cache-ID = c5259891962d1749
+INFO: [Coretcl 2-1174] Renamed 9 cell refs.
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 3222.555 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/kria_projects_files/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260/AXI_DMA_Based_FPGA_Accelerator_Integration_on_Kria_KV260.runs/DMA_bd_axi_traffic_gen_0_1_synth_1/DMA_bd_axi_traffic_gen_0_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file DMA_bd_axi_traffic_gen_0_1_utilization_synth.rpt -pb DMA_bd_axi_traffic_gen_0_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 25 10:39:48 2026...

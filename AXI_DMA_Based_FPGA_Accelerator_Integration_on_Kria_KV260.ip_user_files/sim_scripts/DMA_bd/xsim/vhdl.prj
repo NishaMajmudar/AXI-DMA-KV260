@@ -1,0 +1,8 @@
+vhdl xil_defaultlib  \
+"../../../bd/DMA_bd/ip/DMA_bd_axi_dma_0_1/sim/DMA_bd_axi_dma_0_1.vhd" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_1/sim/bd_504e_psr_aclk_0.vhd" \
+"../../../bd/DMA_bd/ip/DMA_bd_proc_sys_reset_0_1/sim/DMA_bd_proc_sys_reset_0_1.vhd" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_1/sim/bd_901f_psr_aclk_0.vhd" \
+
+# Do not sort compile order
+nosort

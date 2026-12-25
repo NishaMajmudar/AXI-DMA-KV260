@@ -1,0 +1,94 @@
+verilog xil_defaultlib -i "../../../../../../kria_project/2026.2/Vivado/data/rsb/busdef" --include "C:/kria_project/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../DMA_bd/ipshared/c730/hdl" --include "../../../../DMA_bd/ipshared/e718/hdl" --include "../../../../DMA_bd/ipshared/6841/hdl/src/verilog" --include "../../../../DMA_bd/ipshared/aa83/hdl/verilog" --include "../../../../DMA_bd/ipshared/20f0/hdl/verilog" --include "../../../../DMA_bd/ipshared/ec67/hdl" \
+"../../../bd/DMA_bd/ip/DMA_bd_zynq_ultra_ps_e_0_0/sim/DMA_bd_zynq_ultra_ps_e_0_0_vip_wrapper.v" \
+"../../../bd/DMA_bd/ip/DMA_bd_axi_traffic_gen_0_1/sim/DMA_bd_axi_traffic_gen_0_1.v" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/sim/rtl/bd_504e.v" \
+
+sv xil_defaultlib -i "../../../../../../kria_project/2026.2/Vivado/data/rsb/busdef" --include "C:/kria_project/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../DMA_bd/ipshared/c730/hdl" --include "../../../../DMA_bd/ipshared/e718/hdl" --include "../../../../DMA_bd/ipshared/6841/hdl/src/verilog" --include "../../../../DMA_bd/ipshared/aa83/hdl/verilog" --include "../../../../DMA_bd/ipshared/20f0/hdl/verilog" --include "../../../../DMA_bd/ipshared/ec67/hdl" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_2/sim/bd_504e_arsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_3/sim/bd_504e_rsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_4/sim/bd_504e_awsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_5/sim/bd_504e_wsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_6/sim/bd_504e_bsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_7/sim/bd_504e_s00mmu_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_8/sim/bd_504e_s00tr_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_9/sim/bd_504e_s00sic_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_10/sim/bd_504e_s00a2s_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_11/sim/bd_504e_sarn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_12/sim/bd_504e_srn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_13/sim/bd_504e_sawn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_14/sim/bd_504e_swn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_15/sim/bd_504e_sbn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_16/sim/bd_504e_s01mmu_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_17/sim/bd_504e_s01tr_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_18/sim/bd_504e_s01sic_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_19/sim/bd_504e_s01a2s_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_20/sim/bd_504e_sarn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_21/sim/bd_504e_srn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_22/sim/bd_504e_sawn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_23/sim/bd_504e_swn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_24/sim/bd_504e_sbn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_25/sim/bd_504e_m00s2a_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_26/sim/bd_504e_m00arn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_27/sim/bd_504e_m00rn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_28/sim/bd_504e_m00awn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_29/sim/bd_504e_m00wn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_30/sim/bd_504e_m00bn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_31/sim/bd_504e_m00e_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_32/sim/bd_504e_m01s2a_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_33/sim/bd_504e_m01arn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_34/sim/bd_504e_m01rn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_35/sim/bd_504e_m01awn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_36/sim/bd_504e_m01wn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_37/sim/bd_504e_m01bn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/bd_0/ip/ip_38/sim/bd_504e_m01e_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_0_1/sim/DMA_bd_smartconnect_0_1.sv" \
+
+verilog xil_defaultlib -i "../../../../../../kria_project/2026.2/Vivado/data/rsb/busdef" --include "C:/kria_project/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../DMA_bd/ipshared/c730/hdl" --include "../../../../DMA_bd/ipshared/e718/hdl" --include "../../../../DMA_bd/ipshared/6841/hdl/src/verilog" --include "../../../../DMA_bd/ipshared/aa83/hdl/verilog" --include "../../../../DMA_bd/ipshared/20f0/hdl/verilog" --include "../../../../DMA_bd/ipshared/ec67/hdl" \
+"../../../bd/DMA_bd/ip/DMA_bd_xlconstant_0_0/sim/DMA_bd_xlconstant_0_0.v" \
+"../../../bd/DMA_bd/ip/DMA_bd_xlconcat_0_0/sim/DMA_bd_xlconcat_0_0.v" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/sim/rtl/bd_901f.v" \
+
+sv xil_defaultlib -i "../../../../../../kria_project/2026.2/Vivado/data/rsb/busdef" --include "C:/kria_project/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../DMA_bd/ipshared/c730/hdl" --include "../../../../DMA_bd/ipshared/e718/hdl" --include "../../../../DMA_bd/ipshared/6841/hdl/src/verilog" --include "../../../../DMA_bd/ipshared/aa83/hdl/verilog" --include "../../../../DMA_bd/ipshared/20f0/hdl/verilog" --include "../../../../DMA_bd/ipshared/ec67/hdl" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_2/sim/bd_901f_arsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_3/sim/bd_901f_rsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_4/sim/bd_901f_awsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_5/sim/bd_901f_wsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_6/sim/bd_901f_bsw_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_7/sim/bd_901f_s00mmu_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_8/sim/bd_901f_s00tr_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_9/sim/bd_901f_s00sic_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_10/sim/bd_901f_s00a2s_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_11/sim/bd_901f_sarn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_12/sim/bd_901f_srn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_13/sim/bd_901f_s01mmu_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_14/sim/bd_901f_s01tr_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_15/sim/bd_901f_s01sic_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_16/sim/bd_901f_s01a2s_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_17/sim/bd_901f_sawn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_18/sim/bd_901f_swn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_19/sim/bd_901f_sbn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_20/sim/bd_901f_s02mmu_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_21/sim/bd_901f_s02tr_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_22/sim/bd_901f_s02sic_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_23/sim/bd_901f_s02a2s_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_24/sim/bd_901f_sarn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_25/sim/bd_901f_srn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_26/sim/bd_901f_sawn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_27/sim/bd_901f_swn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_28/sim/bd_901f_sbn_1.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_29/sim/bd_901f_m00s2a_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_30/sim/bd_901f_m00arn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_31/sim/bd_901f_m00rn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_32/sim/bd_901f_m00awn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_33/sim/bd_901f_m00wn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_34/sim/bd_901f_m00bn_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/bd_0/ip/ip_35/sim/bd_901f_m00e_0.sv" \
+"../../../bd/DMA_bd/ip/DMA_bd_smartconnect_1_1/sim/DMA_bd_smartconnect_1_1.sv" \
+
+verilog xil_defaultlib -i "../../../../../../kria_project/2026.2/Vivado/data/rsb/busdef" --include "C:/kria_project/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../DMA_bd/ipshared/c730/hdl" --include "../../../../DMA_bd/ipshared/e718/hdl" --include "../../../../DMA_bd/ipshared/6841/hdl/src/verilog" --include "../../../../DMA_bd/ipshared/aa83/hdl/verilog" --include "../../../../DMA_bd/ipshared/20f0/hdl/verilog" --include "../../../../DMA_bd/ipshared/ec67/hdl" \
+"../../../bd/DMA_bd/sim/rtl/DMA_bd.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
